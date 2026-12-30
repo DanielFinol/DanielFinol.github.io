@@ -12,7 +12,7 @@
 </script>
 <style>
 /* Light is the default when no browser/OS preference can be detected; a dark system setting switches to dark. */
-:root{--bg:#fbf1c7;--fg:#3c3836;--muted:#665c54;--rule:#d5c4a1;--accent:#af3a03;--accent2:#427b58;--hover:#f2e5bc;--focus:#b57614;--hl:rgba(215,153,33,.32);color-scheme:light}
+:root{--bg:#f8f3e6;--fg:#3c3836;--muted:#665c54;--rule:#d9cfb9;--accent:#af3a03;--accent2:#427b58;--hover:#efe8d6;--focus:#b57614;--hl:rgba(215,153,33,.32);color-scheme:light}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#000;--fg:#ebdbb2;--muted:#a89984;--rule:#3c3836;--accent:#fe8019;--accent2:#8ec07c;--hover:#12100f;--focus:#fabd2f;--hl:rgba(250,189,47,.24);color-scheme:dark}}
 :root[data-theme=dark]{--bg:#000;--fg:#ebdbb2;--muted:#a89984;--rule:#3c3836;--accent:#fe8019;--accent2:#8ec07c;--hover:#12100f;--focus:#fabd2f;--hl:rgba(250,189,47,.24);color-scheme:dark}
 *{box-sizing:border-box}
@@ -37,7 +37,7 @@ a:hover{text-decoration-thickness:2px}
 header{padding:3.25rem 0 1.75rem}
 h1{margin:0;font-size:clamp(2.1rem,7vw,3.4rem);line-height:1.1;font-weight:600;letter-spacing:-.015em;text-wrap:balance}
 .sub{margin:.9rem 0 0;font-size:1.2rem;font-style:italic;color:var(--muted);text-wrap:balance}
-.sub .nw{white-space:nowrap}
+.sub .nw{display:inline-block}
 .contact{margin:1.25rem 0 0;display:flex;flex-wrap:wrap;gap:.25rem 1.5rem;font-size:.95rem;color:var(--muted)}
 body[data-view=home] header{text-align:center;padding:4.5rem 0 .5rem}
 body[data-view=home] .contact{justify-content:center}
