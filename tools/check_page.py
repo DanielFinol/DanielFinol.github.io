@@ -59,6 +59,16 @@ async def main():
         await pg.click('#totop'); await pg.wait_for_timeout(1200)
         check('back-to-top returns to top', await pg.evaluate('pageYOffset') == 0)
         await pg.click('#theme'); check('theme toggle sets data-theme', await pg.evaluate('document.documentElement.dataset.theme') in ('light', 'dark'))
+        wide = []
+        for w in (390, 320):
+            await pg.set_viewport_size({'width': w, 'height': 800})
+            for lang in ('en', 'es'):
+                await pg.click(f'.seg button[data-lang={lang}]')
+                for v in ('home', 'resume', 'cv'):
+                    await pg.click(f'a[data-v={v}]'); await pg.wait_for_timeout(50)
+                    if await pg.evaluate('document.documentElement.scrollWidth > innerWidth'): wide.append((w, lang, v))
+        check('nothing runs off the screen at phone width (every view, both languages)', not wide)
+        if wide: print(wide)
         check('no console/page errors', not errs)
         if errs: print(errs)
         await b.close()

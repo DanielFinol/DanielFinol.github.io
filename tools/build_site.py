@@ -118,6 +118,14 @@ TOPICS = [
       ci=[r"\blaw\b", r"\bderecho", r"\blegal\b", r"jurídic", r"intellectual property", r"propiedad intelectual",
           r"copyright", r"transparen", r"\bethic", r"ai safety", r"sécurité de l.ia", r"alignment", r"transformative ai"],
       cs=[]),
+ # Follows the "Cursos seleccionados" of the owner's teaching résumé (time series and finance, behaviour and
+ # models, networks, social sciences and humanities). Ipsos is a market-research company.
+ dict(key='soc', en="Society, humanities, economics & finance", es="Sociedad, humanidades, economía y finanzas",
+      ci=[r"time series", r"portfolio risk management", r"school budgeting", r"irrational behavior", r"model thinking",
+          r"networked life", r"network analysis", r"network science", r"social data", r"digital humanities",
+          r"humanities analytics", r"global history", r"history of humankind", r"political philosophy", r"philosophy",
+          r"moralities", r"ipsos"],
+      cs=[]),
  dict(key='math', en="Mathematics & optimization", es="Matemáticas y optimización",
       ci=[r"optimi[sz]", r"optimizac", r"mathematic", r"matemátic", r"calculus i\b", r"cálculo i\b", r"calculus:",
           r"differential equations", r"stochastic", r"estocástic", r"multidimensional", r"surrogate", r"sustitutos",
